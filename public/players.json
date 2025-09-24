@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batsman",
+    "rating": 9.5,
+    "left-hand-bat": false,
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/zY6pwCd/images.webp"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Batsman",
+    "rating": 9.0,
+    "left-hand-bat": false,
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/kgNVs8sN/licensed-image.webp"
+  },
+  {
+    "id": 3,
+    "name": "David Warner",
+    "country": "Australia",
+    "role": "Batsman",
+    "rating": 8.8,
+    "left-hand-bat": true,
+    "price": 1300000,
+    "image": "https://i.ibb.co.com/s937q6Dm/download.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "role": "Batsman",
+    "rating": 9.1,
+    "left-hand-bat": false,
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/N6C7F6Jx/images.webp"
+  },
+  {
+    "id": 5,
+    "name": "Ben Stokes",
+    "country": "England",
+    "role": "All-Rounder",
+    "rating": 8.9,
+    "left-hand-bat": true,
+    "price": 1100000,
+    "image": "https://i.ibb.co.com/bgBg9jsd/licensed-image.webp"
+  },
+  {
+    "id": 6,
+    "name": "Joe Root",
+    "country": "England",
+    "role": "Batsman",
+    "rating": 8.7,
+    "left-hand-bat": false,
+    "price": 1000000,
+    "image": "https://i.ibb.co.com/5WXZdn3g/download.webp"
+  },
+  {
+    "id": 7,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "rating": 9.2,
+    "left-hand-bat": false,
+    "price": 1250000,
+    "image": "https://i.ibb.co.com/prsP2sps/licensed-image.webp"
+  },
+  {
+    "id": 8,
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Bowler",
+    "rating": 8.5,
+    "left-hand-bat": true,
+    "price": 900000,
+    "image": "https://i.ibb.co.com/6kTjBvK/download.webp"
+  },
+  {
+    "id": 9,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "rating": 9.3,
+    "left-hand-bat": false,
+    "price": 1350000,
+    "image": "https://i.ibb.co.com/twV2Zz1r/images.webp"
+  },
+  {
+    "id": 10,
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "rating": 8.6,
+    "left-hand-bat": true,
+    "price": 950000,
+    "image": "https://i.ibb.co.com/tpm5WRPb/images.webp"
+  },
+  {
+    "id": 11,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "role": "Bowler",
+    "rating": 9.0,
+    "left-hand-bat": false,
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/tMs1zXfx/images.webp"
+  },
+  {
+    "id": 12,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 9.1,
+    "left-hand-bat": true,
+    "price": 1150000,
+    "image": "https://i.ibb.co.com/jPVtqXdq/licensed-image.webp"
+  }
+]
